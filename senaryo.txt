@@ -1,0 +1,7 @@
+Senaryo 2: Veri Replikasyonu (Transactional Replication)
+• • Publisher, Distributor ve Subscriber rollerini ayırın.
+• • Transactional Replication kurulumu yapın (SQL Server Management Studio
+üzerinden).
+• • Ürün tablosunda bir değişiklik yapın ve subscriber tarafına yansıyıp yansımadığını
+kontrol edin.
+• • Senaryoyu belgeleyin, ekran görüntüleriyle destekleyin
